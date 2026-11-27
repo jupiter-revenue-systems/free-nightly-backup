@@ -1,0 +1,19 @@
+# Save this file in your backup folder with the name: .gitignore
+# Plain words: anything listed here is never sent to GitHub.
+
+# The backup's own log
+backup.log
+
+# Files that usually hold passwords, keys or tokens
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*credentials*
+*secret*
+*token*
+
+# Computer clutter
+.DS_Store
+Thumbs.db
